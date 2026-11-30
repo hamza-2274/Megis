@@ -114,11 +114,11 @@ void FTL::Execute_simulator_event(MQSimEngine::Sim_Event* event)
     // -----------------------------------------------------------
     // 2. SAFETY FIRST: Do NOT block other events yet
     // -----------------------------------------------------------
-    // removed the "if (megis_mode) return;" line.
+    // We removed the "if (megis_mode) return;" line.
     // This ensures that Flash Read/Write completions can still happen.
     
-    //  original FTL.cpp had logic here..
-    //.
+    // If your original FTL.cpp had logic here, paste it back.
+    // If it was empty (as in your uploaded file), leave it empty.
 }
 
     void FTL::Validate_simulation_config()
